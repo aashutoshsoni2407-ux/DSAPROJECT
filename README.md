@@ -116,6 +116,5 @@ Sum of Polynomials = 3x^3 + 5x^2 + 6x^1 + 7x^0
   - If all terms sum to `0`, nothing is printed after `Sum of Polynomials = `.
 
 ## Author
-
-- **Name:** [Your Name]
+- **Name:** AASHUTOSH SONI 
 - **Course:** B.Tech CSE (Data Structures / C Programming)
